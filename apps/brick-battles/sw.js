@@ -1,16 +1,27 @@
 // Generated at build time by scripts/service-worker.mjs. Do not edit.
-const CACHE = "brick-battles-282cbd3370d9";
+const CACHE = "brick-battles-f096831c39a7";
 const PREFIX = "brick-battles-";
 const FILES = [
   "./",
-  "./assets/index-DkOsZGv3.js",
+  "./assets/index-CErD3rEp.js",
   "./assets/index-g5z9Vmr_.css",
   "./favicon.svg",
   "./icons/apple-touch-icon.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./index.html",
-  "./manifest.webmanifest"
+  "./manifest.webmanifest",
+  "./narration/archer.mp3",
+  "./narration/boombug.mp3",
+  "./narration/dragon.mp3",
+  "./narration/golem.mp3",
+  "./narration/healer.mp3",
+  "./narration/knight.mp3",
+  "./narration/rocketbird.mp3",
+  "./narration/skeleton.mp3",
+  "./narration/spider.mp3",
+  "./narration/wizard.mp3",
+  "./narration/zombie.mp3"
 ];
 
 // Install: download the whole game into a fresh, versioned cache.
