@@ -1,15 +1,14 @@
 // Generated at build time by scripts/service-worker.mjs. Do not edit.
-const CACHE = "brick-battles-a16b2b942bed";
+const CACHE = "brick-battles-9333f1ddedb3";
 const PREFIX = "brick-battles-";
 const FILES = [
   "./",
-  "./assets/index-BRvWRjdH.css",
-  "./assets/index-qI03RVd4.js",
+  "./assets/index-DQE47I5t.js",
+  "./assets/index-J6JXvM2m.css",
   "./favicon.svg",
   "./icons/apple-touch-icon.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
-  "./icons/icon-maskable-512.png",
   "./index.html",
   "./manifest.webmanifest"
 ];
