@@ -1,5 +1,5 @@
 // Generated at build time by scripts/service-worker.mjs. Do not edit.
-const CACHE = "brick-battles-f096831c39a7";
+const CACHE = "brick-battles-1f1ff3933497";
 const PREFIX = "brick-battles-";
 const FILES = [
   "./",
